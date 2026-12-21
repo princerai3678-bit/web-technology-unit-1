@@ -61,3 +61,6 @@ Client-Server Architecture is an important concept in web technology. It allows 
 Subject: Web Technology
 Topic: Client-Server Architecture
 Unit: 1
+## Client-Server Architecture Diagram
+
+![Client Server Architecture](client-server-architecture.png)
